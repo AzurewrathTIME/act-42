@@ -1,0 +1,5 @@
+Administrador|admin|123|admin
+Profesor|maestro|123|maestro
+Estudiante|alumno|123|alumno
+sic|seven|123|admin
+67|67|67|alumno
